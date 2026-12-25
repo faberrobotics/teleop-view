@@ -1,0 +1,16 @@
+name: runs on Ubuntu
+on: [push, workflow_dispatch]
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        case: ["s1:lab", "s2:ocean"]
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -yq cmake g++ pkg-config python3-venv libavcodec-dev libavformat-dev libavutil-dev
+      - run: |
+          python3 -m venv .venv && source .venv/bin/activate && pip install -q -r requirements.txt
+          python3 tools/run.py --only ${{ matrix.case }}
+          python3 tools/view.py runs/last/$(echo ${{ matrix.case }} | tr : -)

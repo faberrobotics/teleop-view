@@ -1,0 +1,11 @@
+# The camera rig, from the calibration of 2207 (rig frame: x right, y down, z forward; origin: where the neck's axes meet)
+eye_px 1280
+f_px 431.403516
+centre 640 640
+theta_max_deg 84
+exposure_us 8000
+left.lens  -0.032 -0.200 0.130
+right.lens  0.032 -0.200 0.130
+# rig <- camera, row major
+left.R 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000
+right.R 0.999993908 0.000000000 -0.003490651 -0.000009138 0.999996573 -0.002617975 0.003490639 0.002617991 0.999990481

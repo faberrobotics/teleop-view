@@ -1,0 +1,7 @@
+# a cellular uplink that drops to a quarter, and a short outage
+one_way_ms 38
+jitter_ms 12
+queue_ms 250
+loss 0.002 0.2 0.002 0.5
+mbps 0:10 7:2.5 13:6 17:10
+outage 15.2:0.6

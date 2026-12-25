@@ -1,0 +1,7 @@
+# a shop's Wi-Fi: losses come in bursts, the rate moves
+one_way_ms 4
+jitter_ms 6
+queue_ms 150
+loss 0.0015 0.08 0.0005 0.6
+reorder 0.002
+mbps 0:25 6:14 9:25 14:10 16:25

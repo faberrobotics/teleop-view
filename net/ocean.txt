@@ -1,0 +1,7 @@
+# the operator is on another continent
+one_way_ms 92
+jitter_ms 8
+queue_ms 200
+loss 0.004 0.25 0.004 0.5
+reorder 0.004
+mbps 0:14
